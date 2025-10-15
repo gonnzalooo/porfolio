@@ -8,6 +8,5 @@
 - Mejorando mis habilidades en diseño y accesibilidad web.  
 
 ## 📫 Contacto
-- ✉️ **Correo:** tuemail@gmail.com  
-- 💼 [LinkedIn](https://linkedin.com/in/tuusuario)  
-- 🐙 [GitHub](https://github.com/tuusuario)
+- ✉️ **Correo:** gofega05@gmail.com  
+- 🐙 [GitHub](https://github.com/gonnzalooo)
